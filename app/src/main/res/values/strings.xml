@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">Art Space</string>
+
+    <string name="image_desc_1">Mapa de Europa del 1444AD</string>
+    <string name="title_desc_1">Mapa de Europa</string>
+    <string name="detail_desc_1">1444AD</string>
+
+    <string name="image_desc_2">Edificio en Moscú</string>
+    <string name="title_desc_2">Edificio en Moscú</string>
+    <string name="detail_desc_2">Albúm pesonal</string>
+
+    <string name="image_desc_3">Gato iluminado</string>
+    <string name="title_desc_3">Gato iluminado</string>
+    <string name="detail_desc_3">Dibujo</string>
+
+    <string name="image_desc_4">Guitarra electrónica Variax 700</string>
+    <string name="title_desc_4">Guitarra electrónica</string>
+    <string name="detail_desc_4">Variax 700</string>
+
+    <string name="image_desc_5">TV</string>
+    <string name="title_desc_5">TV</string>
+    <string name="detail_desc_5">New World Order Edition</string>
+
+</resources>
